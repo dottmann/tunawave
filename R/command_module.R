@@ -81,6 +81,7 @@ background_mortality_scale <- 0.9      # Scale background mortality down to "dis
 sensitivity_folder <- ifelse(background_mortality_scale == 0.95, "/mcgurck_sensitivity/95",
                              ifelse(background_mortality_scale == 0.85, "/mcgurck_sensitivity/85",
                                     ""))
+heatwave_scenario <- F                 # Heatwave scenario
 source("R/fitness_module.R")           # Estimated time: 1-4 minutes
 beep(1)                                # Give acoustic warning
 
